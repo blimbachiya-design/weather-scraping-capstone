@@ -72,8 +72,11 @@ df.to_csv("cleaned_weather_data.csv", index=False)
 print("\nAFTER CLEANING:")
 print(df.to_string(index=False))
 
+missing_after = df.isnull().sum().sum()
+
 print("\nCleaning Summary:")
 print("Missing values before cleaning:", missing_before)
+print("Missing values after cleaning:", missing_after)
 print("Duplicate rows before cleaning:", duplicates_before)
 print("Duplicate rows after cleaning:", df.duplicated().sum())
 print("Cleaned dataset saved successfully!")
