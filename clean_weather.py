@@ -8,10 +8,11 @@ df = pd.read_csv("raw_weather_data.csv")
 print("Before Cleaning:")
 print(df.to_string(index=False))
 print("\nOriginal data information:")
-print(df.info())
+
+df.info()
 
 #task3: clean the dataset by handling missing and duplicate values
-df = df.replace(["", "N/A", "n/a"], pd.NA)
+df = df.replace(["", "N/A", "n/a", "unknown"], pd.NA)
 
 missing_before = df.isnull().sum().sum()
 duplicates_before = df.duplicated().sum()
@@ -20,12 +21,12 @@ df = df.drop_duplicates()
 
 #task4: clean and convert numeric measurements
 df["Temperature"] = pd.to_numeric(
-    df["Temperature"].str.extract(r"(\d+\.?\d*)")[0], 
+    df["Temperature"].str.extract(r"(-?\d+(?:\.\d+)?)")[0], 
     errors="coerce"
 )
 
 df["Feels_Like"] = pd.to_numeric(
-    df["Feels_Like"].str.extract(r"(\d+\.?\d*)")[0],
+    df["Feels_Like"].str.extract(r"(-?\d+(?:\.\d+)?)")[0],
     errors="coerce"
 )
 
