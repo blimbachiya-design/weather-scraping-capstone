@@ -8,7 +8,7 @@ print("BEFORE CLEANING:")
 print(df.to_string(index=False))
 
 #task3 handle missing-value markers
-df = df.replace(["", "N/A", "n/a", "Unknown"], pd.NA)
+df = df.replace(["", "N/A", "n/a", "unknown", "Unknown"], pd.NA)
 
 missing_before = df.isnull().sum().sum()
 duplicates_before = df.duplicated().sum()
