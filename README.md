@@ -123,9 +123,6 @@ Contains the processed weather information with standardized text and numeric me
 - Website HTML structures may change, which could require updates to the Selenium selectors.
 - Missing values are preserved when a measurement cannot be extracted rather than being replaced with invented values.
 
-### Future Development: 
-
-Since this project is part of a larger capstone project, future development may include storing weather data in a SQLite database, querying the collected information, and building a Streamlit dashboard to visualize weather trends.
 
 ### Created as part of the Code the Dream Python 26.4 course capstone project. 
 
