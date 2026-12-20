@@ -17,8 +17,6 @@ csv_files = {
 #task3 connect to SQlite database
 try: 
     with sqlite3.connect(db_path) as conn:
-        #remove the old table from the previous version
-        conn.execute("DROP TABLE IF EXISTS weather_data")
 
         #task4 import each CSV into its own SQL table
 
@@ -63,3 +61,7 @@ try:
 
 except (sqlite3.Error, FileNotFoundError, pd.errors.ParserError) as e:
     print(f"Database error: {e}")
+
+
+
+
