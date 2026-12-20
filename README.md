@@ -128,3 +128,43 @@ Contains the processed weather information with standardized text and numeric me
 Since this project is part of a larger capstone project, future development may include storing weather data in a SQLite database, querying the collected information, and building a Streamlit dashboard to visualize weather trends.
 
 ### Created as part of the Code the Dream Python 26.4 course capstone project. 
+
+### Week 11: Interactive Weather Dashboard
+The final stage of this capstone project uses Streamlit and Plotly to create an interactive dashboard using weather data stored in the SQLite database.
+
+### Dashboard features: 
+
+The dashboard includes three visualizations:
+
+1. **Temperature Comparison:** Compares current temperature, feels-like temperature, and dew point.
+2. **Forecast High and Low:** Visualizes the forecast temperature range.
+3. **Interactive Weather Measurements:** Uses a dropdown selector to explore temperature, feels-like temperature, humidity, dew point, and wind speed through an interactive gauge.
+
+The dashboard also displays summary metrics, including temperature, humidity, wind speed, weather conditions, and wind direction.
+
+### Technologies that were used: 
+- Python
+- Streamlit
+- Plotly
+- Pandas
+- SQLite
+
+### Running the dashboard
+
+ After activating the virtual environment and installing dependencies, run:
+
+    streamlit run app.py
+
+The dashboard will open locally in a web browser at:
+
+    http://localhost:8501
+
+### Data Source and limitations:
+
+The dashboard reads weather information from the `cleaned_weather_data` table in `weather.db`.
+
+The current dataset contains a weather observation for Almaty, Kazakhstan. The visualizations reflect the available stored data and do not represent a live weather feed.
+
+#### Future Development
+
+Future improvements could include collecting weather observations over multiple dates, adding more cities, and visualizing historical weather trends.
